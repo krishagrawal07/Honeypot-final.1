@@ -1,0 +1,4 @@
+{
+  "/api/activity/stream/route": "app/api/activity/stream/route.js",
+  "/page": "app/page.js"
+}
